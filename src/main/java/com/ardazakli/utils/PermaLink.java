@@ -1,5 +1,5 @@
 package com.ardazakli.utils;
 
 public class PermaLink {
-    // github:
+    // github: https://github.com/ArdaFA/spring
 }
